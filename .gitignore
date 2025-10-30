@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.ipynb_checkpoints
+
+# System
+.DS_Store
+Thumbs.db
+
+# virtualenvs
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/
+
+# IDEs
+.vscode/
+.idea/
+
+# Model & data (optional - uncomment if you want them tracked)
+# final_placement_model.pkl
+# placement_dataset.csv
